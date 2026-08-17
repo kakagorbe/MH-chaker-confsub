@@ -1,0 +1,122 @@
+{
+  "brand": "@Raydikalx",
+  "generator": "RaydikalxBot aggregator",
+  "updated_at": "2026-06-06T11:17:31.218594+00:00",
+  "updated_at_unix": 1780744651,
+  "next_update_eta": "2026-06-06T11:48:31.218594+00:00",
+  "update_interval_minutes": 31,
+  "elapsed_seconds": 1.8,
+  "raw_base": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main",
+  "cdn_base": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main",
+  "categories": {
+    "all": {
+      "unique": 2623,
+      "broken": 4,
+      "duplicates": 3489,
+      "total_fetched": 6116,
+      "active_sources": 17,
+      "protocols": {
+        "vless": 1861,
+        "shadowsocks": 273,
+        "trojan": 245,
+        "vmess": 193,
+        "hysteria2": 49,
+        "tuic": 1,
+        "shadowsocksr": 1
+      },
+      "files": {
+        "configs_txt": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs.txt",
+        "configs_base64": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
+        "clash_yaml": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/clash.yaml",
+        "singbox_json": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/singbox.json"
+      }
+    },
+    "heavy": {
+      "unique": 2499,
+      "broken": 4,
+      "duplicates": 2983,
+      "total_fetched": 5486,
+      "active_sources": 13,
+      "protocols": {
+        "vless": 1796,
+        "shadowsocks": 273,
+        "trojan": 209,
+        "vmess": 193,
+        "hysteria2": 26,
+        "tuic": 1,
+        "shadowsocksr": 1
+      },
+      "files": {
+        "configs_txt": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/heavy/configs.txt",
+        "configs_base64": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/heavy/configs_base64.txt",
+        "clash_yaml": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/heavy/clash.yaml",
+        "singbox_json": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/heavy/singbox.json"
+      }
+    },
+    "light": {
+      "unique": 322,
+      "broken": 0,
+      "duplicates": 308,
+      "total_fetched": 630,
+      "active_sources": 4,
+      "protocols": {
+        "vless": 208,
+        "trojan": 71,
+        "hysteria2": 36,
+        "shadowsocks": 6,
+        "vmess": 1
+      },
+      "files": {
+        "configs_txt": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/light/configs.txt",
+        "configs_base64": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/light/configs_base64.txt",
+        "clash_yaml": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/light/clash.yaml",
+        "singbox_json": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/light/singbox.json"
+      }
+    }
+  },
+  "protocols": {
+    "vless": 1861,
+    "shadowsocks": 273,
+    "trojan": 245,
+    "vmess": 193,
+    "hysteria2": 49,
+    "shadowsocksr": 1,
+    "tuic": 1,
+    "hysteria": 0,
+    "wireguard": 0,
+    "juicity": 0,
+    "anytls": 0,
+    "snell": 0,
+    "mieru": 0,
+    "socks": 0
+  },
+  "protocol_files": {
+    "vless": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/vless.txt",
+    "vmess": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/vmess.txt",
+    "trojan": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/trojan.txt",
+    "shadowsocks": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/shadowsocks.txt",
+    "shadowsocksr": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/shadowsocksr.txt",
+    "hysteria2": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/hysteria2.txt",
+    "hysteria": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/hysteria.txt",
+    "tuic": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/tuic.txt",
+    "wireguard": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/wireguard.txt",
+    "juicity": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/juicity.txt",
+    "anytls": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/anytls.txt",
+    "snell": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/snell.txt",
+    "mieru": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/mieru.txt",
+    "socks": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/protocols/socks.txt"
+  },
+  "archive": {
+    "all_broken": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/all_broken.txt",
+    "all_duplicates": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/all_duplicates.txt",
+    "heavy_broken": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/heavy_broken.txt",
+    "heavy_duplicates": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/heavy_duplicates.txt",
+    "light_broken": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/light_broken.txt",
+    "light_duplicates": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/archive/light_duplicates.txt"
+  },
+  "sources": {
+    "light_count": 9,
+    "heavy_count": 13,
+    "total_count": 22
+  }
+}
